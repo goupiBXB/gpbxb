@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>狗屁补习班宣传动画V2 · 专攻初中数学</title>
+<title>狗屁补习班官网 · 专攻初中数学</title>
 <link rel="preconnect" href="https://miaoda.feishu.cn">
 <link href="https://miaoda.feishu.cn/fonts/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -16,6 +16,7 @@
   --md-sys-on-secondary: #ffffff;
   --md-sys-secondary-container: #d8e2f7;
   --md-sys-on-secondary-container: #111c2c;
+  --md-sys-tertiary-container: #f3daff;
   --md-sys-error: #ba1a1a;
   --md-sys-on-error: #ffffff;
   --md-sys-surface: #fafbff;
@@ -30,6 +31,7 @@
   --radius-lg: 12px;
   --radius-xl: 16px;
   --radius-xxl: 28px;
+  --radius-full: 9999px;
 }
 * { margin:0; padding:0; box-sizing:border-box; }
 html { scroll-behavior:smooth; }
@@ -46,6 +48,83 @@ nav.top-app-bar {
   background:var(--md-sys-primary);
   color:var(--md-sys-on-primary);
   box-shadow:var(--elevation-2);
+}
+.disclaimer-banner {
+  background-color: #fff3cd; 
+  color: #856404; 
+  border-bottom: 1px solid #ffeeba;
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.5;
+}
+.disclaimer-banner strong {
+  color: #dc3545; 
+  font-weight: 700;
+}
+
+/* --- 招生公告横幅样式 --- */
+.announcement-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  background: linear-gradient(90deg, var(--md-sys-tertiary-container) 0%, var(--md-sys-primary-container) 100%);
+  color: var(--md-sys-on-primary-container);
+  padding: 16px 24px;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1.05rem;
+  border-bottom: 1px solid var(--md-sys-surface-variant);
+  transition: all 0.2s;
+  position: relative;
+  overflow: hidden;
+  flex-wrap: wrap;
+}
+.announcement-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%; width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.5), transparent);
+  transition: left 0.6s ease-in-out;
+}
+.announcement-banner:hover::before {
+  left: 100%;
+}
+.announcement-banner:hover {
+  filter: brightness(0.96);
+}
+.announcement-banner .ann-icon {
+  font-size: 1.4rem;
+}
+.announcement-banner .ann-badge {
+  background: var(--md-sys-error);
+  color: #fff;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  animation: pulse 2s infinite;
+}
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(186, 26, 26, 0.6); }
+  70% { box-shadow: 0 0 0 8px rgba(186, 26, 26, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(186, 26, 26, 0); }
+}
+/* ----------------------------- */
+
+footer .disclaimer-text {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.5);
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.6;
 }
 .nav-inner { display:flex; align-items:center; justify-content:space-between; height:64px; }
 .brand { font-weight:700; font-size:1.25rem; letter-spacing:0.05em; }
@@ -200,7 +279,7 @@ footer .f-brand { font-weight:500; font-size:1.2rem; margin-bottom:10px; color:#
 footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
 
 @media print {
-  nav.top-app-bar { display:none !important; }
+  nav.top-app-bar, .announcement-banner { display:none !important; }
   html,body{ background:#fff; }
   section{ padding:24px 0; page-break-inside:avoid; }
   .cta,.download-card a{ border:1px solid #777; color:#111; background:#fff !important; box-shadow:none !important; }
@@ -213,7 +292,7 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
 
 <nav class="top-app-bar">
   <div class="wrap nav-inner">
-    <div class="brand">狗屁<span>数学</span>补习班</div>
+    <div class="brand">狗屁<span>数学</span>补习班官网</div>
     <div class="nav-links">
       <a href="#pain">痛点</a>
       <a href="#about">机构介绍</a>
@@ -224,16 +303,27 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
   </div>
 </nav>
 
+<div class="disclaimer-banner">
+  <strong>郑重声明：</strong>本网站为<strong>纯属虚构的恶搞/娱乐性质页面</strong>，所有机构、人物、课程、价格及服务均为虚构设定，<strong>不存在任何真实的教育培训业务</strong>。请勿当真，切勿尝试联系报名或转账！
+</div>
+
+<!-- 招生简章跳转公告 (已修改链接并添加新标签页打开属性) -->
+<a href="https://goupibxb.github.io/zhaosheng" target="_blank" rel="noopener noreferrer" class="announcement-banner">
+  <span class="ann-icon">📢</span>
+  <span>2027 秋季“渡劫”招生简章已发布！点击查看入学测试与报名协议</span>
+  <span class="ann-badge">NEW</span>
+</a>
+
 <header class="hero">
   <div class="wrap hero-grid">
     <div>
       <div class="tag">专攻初中数学 · 提分辅导</div>
-      <h1>狗屁补习班<span class="accent">宣传动画</span></h1>
+      <h1>狗屁补习班<span class="accent">官方网站</span></h1>
       <p>一间从侏罗纪开到现在的初中数学补习班，把每一道题讲明白，让学生学得便利，家长想得安心。</p>
       <a class="cta" href="#pricing">查看课程价格</a>
     </div>
     <div class="hero-img">
-      <img src="assets/guokui.jpg" alt="补习班特色美食锅盔">
+      <img src="assets/storefront.jpg" alt="店面">
     </div>
   </div>
 </header>
@@ -395,12 +485,12 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
             <tr>
               <td>72 分以下基础班</td>
               <td>基础薄弱，知识点漏洞大</td>
-              <td class="price">180 元 / 课时</td>
+              <td class="price">90 元 / 课时</td>
             </tr>
             <tr>
               <td>96 分以下巩固班</td>
               <td>有基础，做题容易丢分</td>
-              <td class="price">90 元 / 课时</td>
+              <td class="price">180 元 / 课时</td>
             </tr>
             <tr>
               <td>108 分以下作业晚辅班</td>
@@ -410,7 +500,7 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
             <tr>
               <td>培优冲刺班</td>
               <td>冲击高分，专项题型训练</td>
-              <td class="price">120 元 / 次</td>
+              <td class="price">200 元 / 次</td>
             </tr>
             <tr>
               <td>狗屁专属班</td>
@@ -458,8 +548,8 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
               <td>狗屁+梅菜干锅盔</td>
             </tr>
             <tr>
-              <td>锅盔单点</td>
-              <td class="price">6 元</td>
+              <td>肚皮味锅盔单点</td>
+              <td class="price">8 元</td>
               <td>荣哥强力推荐特色美食</td>
             </tr>
             <tr>
@@ -488,7 +578,16 @@ footer p { font-size:0.9rem; opacity:0.85; margin-bottom:4px; }
   <div class="wrap">
     <div class="f-brand">狗屁数学补习班</div>
     <p>专攻初中数学 · 就近走读 · 贴心配套服务</p>
-    <p>本站为宣传演示页面，课程安排与收费以荣哥办公室实际公布为准。</p>
+    
+    <div class="disclaimer-text">
+      <p><strong>【法律与免责声明】</strong></p>
+      <p>1. 本网站（狗屁补习班）所有内容（包括但不限于文字、图片、视频、价格表、人物介绍）均为创作者出于娱乐、恶搞或编程练习目的而虚构，与现实中的任何真实教育机构、个人均无关联。</p>
+      <p>2. 本网站不提供任何真实的教育培训服务，不涉及任何真实的商业交易、收费或报名行为。</p>
+      <p>3. 任何因误信本网站内容而产生的误解、行为或损失，本网站及创作者概不负责。请未成年人及家长理性看待，切勿当真。</p>
+      <p>4. 页面中涉及的“君兰中学”等名称仅为本地化恶搞梗，无意冒犯任何真实学校。</p>
+    </div>
+    
+    <p style="margin-top: 20px; font-size: 0.85rem;">© 2026 狗屁补习班恶搞项目组 · 仅供娱乐</p>
   </div>
 </footer>
 
