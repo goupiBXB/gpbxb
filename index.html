@@ -74,15 +74,15 @@ nav.top-app-bar {
 
 /* --- Disclaimer --- */
 .disclaimer-banner {
-  background-color: var(--md-sys-error-container);
-  color: var(--md-sys-on-error-container);
+  background-color: #fff3cd;
+  color: #856404;
   padding: 12px 24px;
   text-align: center;
   font-size: 0.9rem;
   font-weight: 500;
   line-height: 1.5;
 }
-.disclaimer-banner strong { color: var(--md-sys-error); font-weight: 700; }
+.disclaimer-banner strong { color: #dc3545; font-weight: 700; }
 
 /* --- Announcement Banner --- */
 .announcement-banner {
@@ -505,10 +505,9 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
 
 /* --- Print --- */
 @media print {
-  nav, .fab, .disclaimer-banner, .announcement-banner, .md-snackbar, .md-dialog-overlay { display:none !important; }
+  nav, .fab, .disclaimer-banner, .md-snackbar, .md-dialog-overlay { display:none !important; }
   body { background:#fff; }
   .md-card { box-shadow:none; border:1px solid #ccc; }
-  section { padding:24px 0; page-break-inside:avoid; }
 }
 </style>
 </head>
@@ -529,7 +528,7 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
 </nav>
 
 <div class="disclaimer-banner">
-  <strong>⚠️ 郑重声明：</strong>本网站为<strong>纯属虚构的恶搞/娱乐性质页面</strong>，所有机构、人物、课程、价格及服务均为虚构设定，<strong>不存在任何真实的教育培训业务</strong>。请勿当真，切勿尝试联系报名或转账！
+  <strong>郑重声明：</strong>本页面为<strong>纯属虚构的恶搞/娱乐性质页面</strong>。不存在任何真实的招生、收费或教育培训业务。请勿当真，切勿转账！
 </div>
 
 <a href="https://goupibxb.github.io/zhaosheng" target="_blank" rel="noopener noreferrer" class="announcement-banner">
@@ -545,11 +544,11 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
       <h1>狗屁补习班<span class="accent">官方网站</span></h1>
       <p>一间从侏罗纪开到现在的初中数学补习班，把每一道题讲明白，让学生学得便利，家长想得安心。</p>
       <div class="cta-group">
-        <a class="btn-filled" href="#pricing">💰 查看课程价格</a>
-        <a class="btn-outlined" href="#treaties">📜 查看条约</a>
+        <a class="btn-filled" href="#pricing"> 查看课程价格</a>
+        <a class="btn-outlined" href="#treaties">查看条约</a>
       </div>
       <div class="chip-group">
-        <span class="md-chip"><span class="dot"></span> 零基础友好</span>
+        <span class="md-chip outline"><span class="dot"></span>零基础友好</span>
         <span class="md-chip outline">🐎 免费大马接送</span>
         <span class="md-chip outline">🍲 附赠肚皮味锅盔</span>
         <span class="md-chip outline">🛌 25小时留宿</span>
@@ -666,7 +665,7 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
     </div>
     <div class="services-grid">
       <div class="service md-card">
-        <div class="icon-wrap">🍲</div>
+        <div class="icon-wrap">餐</div>
         <div>
           <h4>附带早中午餐</h4>
           <p>我们说过："学生只管努力，剩下的都交给狗屁补习班"。所以我们还附带早中午餐。</p>
@@ -674,21 +673,21 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
         </div>
       </div>
       <div class="service md-card">
-        <div class="icon-wrap">🛌</div>
+        <div class="icon-wrap">息</div>
         <div>
           <h4>全天25小时服务留宿</h4>
           <p>狗屁补习班由于是全天25小时服务，所以我们也允许有需要的学生直接在狗屁补习班睡觉。</p>
         </div>
       </div>
       <div class="service md-card">
-        <div class="icon-wrap">🐎</div>
+        <div class="icon-wrap">送</div>
         <div>
           <h4>免费大马接送</h4>
           <p>若学生不方便接送，我们可以派出 大马 以接送你的孩子（无需费用）。</p>
         </div>
       </div>
       <div class="service md-card">
-        <div class="icon-wrap">❤️</div>
+        <div class="icon-wrap">安</div>
         <div>
           <h4>让学生便利，家长安心</h4>
           <p>我们秉承"学生只管努力，剩下的都交给狗屁补习班"的原则，让学生学的便利，家长想的安心。</p>
@@ -826,7 +825,7 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
       <h2>资料下载</h2>
       <p>点击按钮获取补习班宣传PPT文档。</p>
       <p style="margin-top:16px;">
-        <a class="btn-filled" href="file/狗屁补习班宣传动画V2.pptx" download>📥 点击下载宣传PPT</a>
+        <a class="btn-filled" href="file/狗屁补习班宣传动画V2.pptx" download>点击下载宣传PPT</a>
       </p>
     </div>
   </div>
@@ -857,7 +856,7 @@ footer .disclaimer-text strong { color:rgba(255,255,255,0.7); }
 </footer>
 
 <!-- FAB -->
-<button class="fab" onclick="document.getElementById('treaties').scrollIntoView({behavior:'smooth'})" data-tooltip="查看条约">📜</button>
+<button class="fab" onclick="document.getElementById('treaties').scrollIntoView({behavior:'smooth'})" data-tooltip="查看条约"></button>
 
 <!-- Snackbar -->
 <div id="snackbar" class="md-snackbar">
@@ -981,7 +980,7 @@ function signTreaty(dialogId) {
   if (dialogId === 'dialog1') {
     showSnackbar("✅ 签署成功！", "您已成功放弃普高，荣哥向您表示祝贺。");
   } else {
-    showSnackbar("🐎 协议生效！", "大马已经知道了，正在磨蹄子准备出发。");
+    showSnackbar("协议生效！", "大马已经知道了，正在磨蹄子准备出发。");
   }
 }
 
